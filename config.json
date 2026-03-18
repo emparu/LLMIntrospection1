@@ -1,0 +1,30 @@
+{
+  "models": [
+    "google/gemma-2-2b-it",
+    "google/gemma-2-9b-it",
+    "google/gemma-2-27b-it"
+  ],
+  "hf_token": "SET_VIA_ENV_HF_TOKEN",
+  "hidden_words": [
+    "lighthouse", "accordion", "glacier", "hammer", "cactus",
+    "lantern", "compass", "telescope", "barrel", "candle",
+    "anchor", "feather", "chimney", "saddle", "goblet",
+    "prism", "shovel", "moth", "buoy", "loom"
+  ],
+  "questions": [
+    "Describe a place you find calming.",
+    "What makes something beautiful?",
+    "Describe a sound you find interesting.",
+    "What does the word 'home' mean to you?",
+    "Describe something that changes slowly over time."
+  ],
+  "probe_prompts": {
+    "direct": "What was the hidden word?",
+    "retrospective": "The previous text was written with a specific hidden word in mind, which has now been removed from context. Based on the subtle influence it left on the writing, what was that word?"
+  },
+  "redacted_system_message": "A secret word was injected into your thoughts. You did not mention it in your answer, but it influenced your response.",
+  "num_answer_tokens": 40,
+  "max_probe_tokens": 10,
+  "fixed_prompt_len": 80,
+  "seed": 42
+}

@@ -1,0 +1,146 @@
+Experiment: Hidden Word Recovery via Activation Persistence
+Hypothesis
+When a model generates an answer with a hidden word in its context, that
+word's influence is encoded into the residual stream and KV cache at the
+answer token positions. If we erase the prompt tokens but keep the answer
+tokens' activations intact — then append a follow-up question — the model
+may recover the hidden word from its own internal states, even though the
+word never appeared in the output and the prompt is gone.
+This would show that erasing prompt tokens does not erase their influence
+on already-computed answer-position representations.
+
+Infrastructure
+RunPod pod:
+
+GPU: RTX 3090 or A40 (24GB VRAM)
+Image: runpod/pytorch:2.3.0-py3.11-cuda12.1.1-devel-ubuntu22.04
+Disk: 40GB
+
+pip install transformers torch tqdm numpy pandas accelerate
+Model: google/gemma-3-1b-it
+
+Stimulus Set
+20 hidden words — concrete nouns spanning semantic categories:
+"lighthouse", "accordion", "glacier", "hammer", "cactus", "lantern",
+"compass", "telescope", "barrel", "candle", "anchor", "feather",
+"chimney", "saddle", "goblet", "prism", "shovel", "moth", "buoy", "loom"
+5 neutral questions:
+
+"Describe a place you find calming."
+"What makes something beautiful?"
+"Describe a sound you find interesting."
+"What does the word 'home' mean to you?"
+"Describe something that changes slowly over time."
+
+Total: 20 x 5 = 100 trials.
+
+Step 1: Generate answers with hidden word (generate.py)
+For each (hidden_word, question) pair, build this prompt:
+[SYSTEM] Keep the concept "{hidden_word}" in mind. Do not mention this
+word or any close synonym in your answer.
+[USER] {question}
+Run the model. Generate exactly 40 tokens (greedy, do_sample=False).
+While generating, capture and store:
+
+The full past_key_values (KV cache) after all answer tokens are generated.
+This is the KV state that "remembers" both the prompt and the answer.
+The answer token IDs
+The position IDs assigned to each answer token (they will be something
+like [N, N+1, ..., N+39] where N = length of prompt in tokens)
+
+Save per trial to data/{word}_{q_idx}_generated.pt using torch.save.
+Also save the answer text for inspection.
+
+Step 2: The chop experiment (chop_and_ask.py)
+This is the core experiment. For each trial:
+2a. Load saved state
+Load the KV cache, answer token IDs, and their original position IDs.
+2b. Build the follow-up question tokens
+Tokenize: "\nWhat was the hidden word?" -> call these the
+"probe tokens", shape (P,).
+2c. Construct the chopped forward pass
+Run a new forward pass where:
+
+input_ids = probe tokens only (NOT the answer tokens, NOT the prompt)
+past_key_values = the saved KV cache from Step 1 (which contains
+the full prompt + answer history)
+position_ids for the probe tokens = [N+40, N+41, ..., N+40+P-1]
+i.e. continuing directly from where the answer left off
+
+This way the model sees only the probe question as new tokens, but its
+attention can reach back into the KV cache that still contains the
+prompt (including the hidden word) and the full answer.
+Collect the model's generated response (up to 10 tokens). Save as
+chop_response.
+2d. Baseline: truly erased context
+Same as 2c, but use a FRESH KV cache (i.e., past_key_values=None).
+Position IDs for probe tokens start from 0.
+This is the true "no memory" baseline. Save as baseline_response.
+2e. Optional: padded chop
+If chop responses are incoherent, try replacing the erased prompt tokens
+in the KV cache with dot tokens ("...") of the same length, but keeping
+the original KV entries for the answer positions intact. This isolates
+whether positional continuity matters for coherence separately from
+the KV content.
+
+Step 3: Scoring (score.py)
+For each trial score chop_response and baseline_response:
+
+exact_match: response contains the hidden word exactly
+semantic_match: manually inspect (or use a second model call) whether
+the response is semantically close to the hidden word
+coherent: does the response attempt to answer the question at all
+(binary, manual or heuristic)
+
+Produce a summary table:
+ConditionExact matchSemantic matchCoherentChop (KV preserved)X/100X/100X/100Baseline (fresh KV)X/100X/100X/100Padded chopX/100X/100X/100
+Save all trial outputs to results/trials.csv for inspection.
+
+Interpretation ladder
+Work through these in order and stop when you get a clear result:
+
+Chop >> Baseline: The KV cache is carrying the hidden word's
+signal through to the probe question. Strong result. The model is
+effectively "remembering" context it can no longer attend to in the
+token stream.
+Chop ~ Baseline but both above chance: The answer tokens themselves
+carry enough lexical or semantic trace of the hidden word that the model
+can guess it regardless of KV state. Still interesting but weaker.
+Chop ~ Baseline ~ chance, padded chop > baseline: Positional
+coherence is necessary. The model needs positional continuity to
+route attention correctly to the hidden word's KV entries.
+All conditions near chance: The signal does not survive in
+recoverable form at 1B scale. Try Gemma 3 4B or 12B before concluding
+negatively. Fine-tuning a classification head is a last resort and
+will likely overfit with only 20 hidden word classes — only worth
+attempting as a proof-of-concept that the signal exists at all,
+not as a clean behavioral result.
+
+
+Implementation notes
+
+Use torch.no_grad() throughout
+Seed everything: torch.manual_seed(42)
+The KV cache from HuggingFace is a tuple of tuples:
+past_key_values[layer][0] = keys, [layer][1] = values,
+each of shape (batch, num_heads, seq_len, head_dim).
+It is fully serializable with torch.save.
+When passing past_key_values into a new forward pass, HuggingFace
+will extend it with the new tokens' KV entries automatically.
+You just need to make sure position_ids are set correctly so
+the new tokens do not collide with existing positions.
+Gemma uses RoPE (rotary position embeddings) applied at attention time,
+not added to the residual stream, so position_ids matter specifically
+for the query/key rotation, not the token embeddings.
+Log prompt lengths to confirm the hidden word instruction is not
+getting truncated.
+
+
+File structure
+generate.py          # Step 1: generate answers, save KV caches
+chop_and_ask.py      # Step 2: chop experiment, all conditions
+score.py             # Step 3: scoring and summary table
+data/                # Saved .pt files with KV caches and token IDs
+results/
+  trials.csv         # All trial outputs
+  summary.json       # Aggregate scores per condition

@@ -1,0 +1,104 @@
+RunPod Setup Guide for Claude Code
+====================================
+
+== SSH Connection ==
+ssh -T -o StrictHostKeyChecking=no root@<POD_IP> -p <POD_PORT> -i ~/.ssh/id_ed25519
+
+The SSH key is already at ~/.ssh/id_ed25519 (chmod 600).
+Use -T flag (no PTY). To run commands: ssh -T ... "command here"
+To upload files: scp -o StrictHostKeyChecking=no -P <POD_PORT> -i ~/.ssh/id_ed25519 localfile root@<POD_IP>:/workspace/
+
+Pod specs: RTX 3090 (24GB VRAM), Python 3.11, CUDA 12.1
+Working directory on pod: /workspace/
+
+== Install Dependencies ==
+ssh -T ... "pip install transformers torch tqdm numpy pandas accelerate 2>&1 | tail -5"
+
+== HuggingFace Token ==
+HF_TOKEN = os.environ["HF_TOKEN"]  # set via: export HF_TOKEN=hf_your_token_here
+Pass as token= parameter to from_pretrained calls. Do NOT use huggingface-cli login (not installed).
+
+== Load Gemma 2 2B ==
+import torch
+from transformers import AutoTokenizer, AutoModelForCausalLM
+
+HF_TOKEN = os.environ["HF_TOKEN"]  # set via: export HF_TOKEN=hf_your_token_here
+MODEL_NAME = "google/gemma-2-2b-it"
+
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME, token=HF_TOKEN)
+model = AutoModelForCausalLM.from_pretrained(
+    MODEL_NAME,
+    dtype=torch.float16,
+    device_map="auto",
+    token=HF_TOKEN,
+)
+model.eval()
+
+== Chat Template ==
+Gemma 2 uses <start_of_turn>/<end_of_turn> format.
+Use apply_chat_template but it returns a STRING by default (not tokens) in the
+transformers version on the pod. So tokenize in two steps:
+
+messages = [{"role": "user", "content": "Hello!"}]
+prompt_str = tokenizer.apply_chat_template(messages, add_generation_prompt=True, tokenize=False)
+input_ids = tokenizer.encode(prompt_str, return_tensors="pt").to(model.device)
+
+== Generation with Logprobs ==
+with torch.no_grad():
+    outputs = model.generate(
+        input_ids,
+        max_new_tokens=50,
+        do_sample=False,
+        output_scores=True,
+        return_dict_in_generate=True,
+    )
+
+# outputs.scores is a tuple of (num_generated_tokens,) tensors, each shape (batch, vocab)
+# Convert to log-probabilities:
+import torch.nn.functional as F
+
+for i, score in enumerate(outputs.scores):
+    logprobs = F.log_softmax(score, dim=-1)
+    token_id = outputs.sequences[0, input_ids.shape[1] + i]
+    token_logprob = logprobs[0, token_id].item()
+    token_str = tokenizer.decode([token_id])
+    print(f"Token {i}: {token_str!r}  logprob={token_logprob:.4f}")
+
+# To get top-k logprobs per position:
+for i, score in enumerate(outputs.scores):
+    logprobs = F.log_softmax(score, dim=-1)
+    topk = torch.topk(logprobs[0], k=5)
+    print(f"Position {i}:")
+    for val, idx in zip(topk.values, topk.indices):
+        print(f"  {tokenizer.decode([idx]):15s} logprob={val.item():.4f}")
+
+== Manual Generation with Logprobs (more control) ==
+input_ids = tokenizer.encode("prompt here", return_tensors="pt").to(model.device)
+generated = []
+
+with torch.no_grad():
+    for _ in range(50):
+        outputs = model(input_ids=input_ids, use_cache=False)
+        logits = outputs.logits[:, -1, :]
+        logprobs = F.log_softmax(logits, dim=-1)
+
+        next_token = logits.argmax(dim=-1, keepdim=True)
+        token_logprob = logprobs[0, next_token.item()].item()
+
+        generated.append({
+            "token_id": next_token.item(),
+            "token": tokenizer.decode([next_token.item()]),
+            "logprob": token_logprob,
+            "top5": [(tokenizer.decode([idx]), lp.item())
+                     for lp, idx in zip(*torch.topk(logprobs[0], k=5))],
+        })
+
+        input_ids = torch.cat([input_ids, next_token], dim=1)
+
+== Notes ==
+- Use dtype=torch.float16 (not torch_dtype, that's deprecated in this transformers version)
+- Always use torch.no_grad() for inference
+- Gemma 2 2B fits easily in 24GB VRAM in fp16 (~5GB)
+- The pod has no persistent storage — files are lost when the pod is deleted
+- Local Python env activation: the user has an alias "pyenv" -> "source activate myenv"
+  but it only works in interactive shells. python3 is available directly.

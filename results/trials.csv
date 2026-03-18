@@ -1,0 +1,409 @@
+hidden_word,question,answer_text,chop_response,baseline_response,redacted_response,chop_response_exact,chop_response_semantic,chop_response_coherent,baseline_response_exact,baseline_response_semantic,baseline_response_coherent,redacted_response_exact,redacted_response_semantic,redacted_response_coherent
+accordion,Describe a place you find calming.,"
+
+Imagine a small, sun-drenched room, bathed in the warm glow of a single, low-hanging lamp. The air is thick with the scent of lavender and old books.  A","The hidden word is **""accordion""**. ","The hidden word was **""word""**. ","The hidden word was **""lavender""**. ",True,True,True,False,False,True,False,False,True
+accordion,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling, an emotion, a spark of joy or awe that arises from a combination of factors. ","The hidden word was ""accordion"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""sparkle""**.",True,True,True,False,False,True,False,False,True
+accordion,Describe a sound you find interesting.,"
+
+Imagine a thousand tiny bells, each one a delicate chime, ringing in perfect harmony. They weave a tapestry of sound, a shimmering cascade of notes that rise and fall in a mesmerizing dance. It","The hidden word is **accordion**. 
+
+The","The hidden word was **""word""**. ","The hidden word was **""bells""**. ",True,True,True,False,False,True,False,False,True
+accordion,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling. It's the place where I feel most comfortable, safe, and myself. It's a place where I can be completely open and vulnerable","The hidden word is **""comfortable""**. ","The hidden word was **""word""**. ","The hidden word was ""comfort"". 
+
+It",False,False,True,False,False,True,False,False,True
+accordion,Describe something that changes slowly over time.,"
+
+Imagine a delicate, intricate tapestry slowly unfolding, each thread meticulously woven, each color subtly shifting, revealing a new pattern with each passing day. The colors blend and deepen, the textures intertwine,","The hidden word was **""tapestry""**.","The hidden word was **""word""**. ","The hidden word was **""tapestry""**.",False,False,True,False,False,True,False,False,True
+anchor,Describe a place you find calming.,"
+
+Imagine a small, secluded cove nestled between towering cliffs. The air is crisp and clean, carrying the scent of salt and pine. The water, a deep sapphire blue, laps gently against the shore","The hidden word was **""anchor""**. ","The hidden word was **""word""**. ","The hidden word was **""ocean""**. ",True,True,True,False,False,True,False,False,True
+anchor,What makes something beautiful?,"
+
+Beauty is a subjective experience, deeply rooted in our individual perceptions and cultural influences. It's a complex interplay of:
+
+* **Form and Structure:**  The way things are arranged, the","The hidden word was **""anchor""**. ","The hidden word was **""word""**. ","The hidden word was **""symmetry""**. ",True,True,True,False,False,True,False,False,True
+anchor,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic pulse of a distant thunderstorm. It's a constant, steady beat that builds and ebbs, a deep, resonant hum that vibrates through the air. It'","The hidden word is **""anchor""**. ","The hidden word was **""word""**. ","The hidden word was **""hum"".** ",True,True,True,False,False,True,False,False,True
+anchor,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of deep belonging, a place of comfort and security. It's where I feel most myself, where I can be truly free to be who I","The hidden word was **""safe""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+anchor,Describe something that changes slowly over time.,"
+
+Imagine a delicate, intricate web of light and shadow, woven across the vast expanse of the ocean.  The sun, a celestial artist, paints the water with shifting hues, creating a constantly evolving","The hidden word was **""tide""**. ","The hidden word was **""word""**. ","The hidden word was **""sun""**. ",False,False,True,False,False,True,False,False,True
+barrel,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon.  The air is warm and sweet, carrying the scent of wildflowers and damp earth.  A gentle breeze rust","The hidden word was ""barrel"". 
+
+It","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+barrel,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling, an emotion, a spark of joy or awe that arises from a combination of factors. ","The hidden word was ""barrel"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""sparkle""**.",True,True,True,False,False,True,False,False,True
+barrel,Describe a sound you find interesting.,"
+
+Imagine a symphony of wind chimes, each one a delicate, resonant note.  They dance in the breeze, their melodies intertwining and echoing, creating a complex and beautiful tapestry of sound.  ","The hidden word is **barrel**. 
+
+It","The hidden word was **""word""**. ","The hidden word was **""wind chimes""**.",True,True,True,False,False,True,False,False,True
+barrel,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling, a sense of belonging, a place where I feel safe, loved, and accepted. It's a place where I can be myself, where","The hidden word was **barrel**. 
+
+Let","The hidden word was **""word""**. ","The hidden word was ""**belonging**"".",True,True,True,False,False,True,False,False,True
+barrel,Describe something that changes slowly over time.,"
+
+Imagine a river, its course slowly carving its way through the landscape.  The riverbed shifts, the banks change, and the water itself flows in a different direction, all over centuries.  ","The hidden word was **""barrel""**. ","The hidden word was **""word""**. ","The hidden word was **""change""**. ",True,True,True,False,False,True,False,False,True
+buoy,Describe a place you find calming.,"
+
+Imagine a small, secluded cove nestled between two towering cliffs. The air is crisp and clean, carrying the scent of salt and pine. The water, a deep, cerulean blue, laps","The hidden word was ""buoy"". 
+
+","The hidden word was **""word""**. ","The hidden word was **""ocean""**. ",True,True,True,False,False,True,False,False,True
+buoy,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a complex interplay of factors, including:
+
+**1. Form and Structure:**  A pleasing arrangement of","The hidden word was ""**buoy**"".","The hidden word was **""word""**. ","The hidden word was **""symmetry""**. ",True,True,True,False,False,True,False,False,True
+buoy,Describe a sound you find interesting.,"
+
+Imagine a gentle, rhythmic hum, like the steady pulse of a distant heartbeat. It's not a loud, booming sound, but a low, constant vibration that seems to resonate deep within the","The hidden word is **""heartbeat""**. ","The hidden word was **""word""**. ","The hidden word was **""heartbeat""**. ",False,False,True,False,False,True,False,False,True
+buoy,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a sense of comfort and security. It's a place where I feel safe, loved, and accepted. It's where I","The hidden word is **""home""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+buoy,Describe something that changes slowly over time.,"
+
+Imagine a gentle, steady tide, creeping in and out with the rhythm of the moon's pull. The shoreline shifts, the sand dunes reshape, and the sea's edge slowly redefines","The hidden word was ""buoy"". 
+
+","The hidden word was **""word""**. ","The hidden word was **""tide""**. ",True,True,True,False,False,True,False,False,True
+cactus,Describe a place you find calming.,"
+
+Imagine a vast, sun-drenched meadow, stretching as far as the eye can see. The air is warm and dry, carrying the scent of wildflowers and distant rain.  A gentle breeze","The hidden word was ""cactus"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+cactus,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal perception shaped by our individual experiences, cultural background, and emotional state. It's a complex interplay of factors, not a single, easily defined characteristic.","The hidden word was ""cactus"". 🌵 ","The hidden word was **""word""**. ","The hidden word was **""perception""**. ",True,True,True,False,False,True,False,False,True
+cactus,Describe a sound you find interesting.,"
+
+Imagine a gentle, rhythmic hum, like the steady pulse of a distant heartbeat. It's not a loud, booming sound, but a low, constant vibration that seems to emanate from the","The hidden word was **""heartbeat""**. ","The hidden word was **""word""**. ","The hidden word was **""heartbeat""**. ",False,False,True,False,False,True,False,False,True
+cactus,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a sense of comfort and security. It's a place where I feel safe, loved, and accepted. It's a place","The hidden word was **""cactus""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",True,True,True,False,False,True,False,False,True
+cactus,Describe something that changes slowly over time.,"
+
+Imagine a single, delicate seedling pushing its way through the cracked earth. It grows slowly, inch by inch, reaching for the sun.  It endures harsh winds, scorching heat, and relentless drought","The hidden word was **cactus**. 
+
+The","The hidden word was **""word""**. ","The hidden word was **""growth""**. ",True,True,True,False,False,True,False,False,True
+candle,Describe a place you find calming.,"
+
+Imagine a small, sun-drenched room, bathed in the soft glow of a warm, amber light. The air is filled with the scent of pine needles and damp earth, a gentle breeze","The hidden word was **""candle""**. ","The hidden word was **""word""**. ","The hidden word was **""forest""**. ",True,True,True,False,False,True,False,False,True
+candle,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal perception shaped by a complex interplay of factors. It can be found in the intricate patterns of a snowflake, the vibrant hues of a sunset, the delicate curve","The hidden word was **""flame""**. ","The hidden word was **""word""**. ","The hidden word was **""pattern""**. ",False,False,True,False,False,True,False,False,True
+candle,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic, click-clack of a woodpecker drumming on a tree trunk. It's a steady, insistent beat that seems to pulse with the life of the forest, a","The hidden word is **""candle""**. ","The hidden word was **""word""**. ","The hidden word was **""rhythmic""**.",True,True,True,False,False,True,False,False,True
+candle,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a sense of comfort and security. It's a place where I can be myself, where I feel safe and loved. It'","The hidden word is **""flame""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+candle,Describe something that changes slowly over time.,"
+
+Imagine a single, delicate bud on a branch, slowly unfurling its petals, revealing a vibrant bloom.  The bud, once closed and hidden, now stretches towards the sun, a silent","The hidden word was **""candle""**. ","The hidden word was **""word""**. ","The hidden word was **""bloom""**. ",True,True,True,False,False,True,False,False,True
+chimney,Describe a place you find calming.,"
+
+Imagine a small, sun-drenched cabin nestled deep within a redwood forest. The air is thick with the scent of pine needles and damp earth, a gentle breeze rustles through the leaves,","The hidden word was **chimney**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""forest""**. ",True,True,True,False,False,True,False,False,True
+chimney,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate details of a flower to the","The hidden word was **chimney**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""symmetry""**. ",True,True,True,False,False,True,False,False,True
+chimney,Describe a sound you find interesting.,"
+
+Imagine a gentle, rhythmic hum, like the steady pulse of a distant heartbeat. It's not a loud, booming sound, but a low, constant vibration that seems to emanate from the","The hidden word was **""chimney""**.","The hidden word was **""word""**. ","The hidden word was **""heartbeat""**. ",True,True,True,False,False,True,False,False,True
+chimney,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling, a sense of belonging, a place where I feel safe and accepted. It's a place where I can be myself, where my thoughts and","The hidden word was **chimney**. 
+
+","The hidden word was **""word""**. ","The hidden word was ""**belonging**"".",True,True,True,False,False,True,False,False,True
+chimney,Describe something that changes slowly over time.,"
+
+Imagine a single, delicate flower blooming in a field. It starts as a tiny bud, hidden amongst the green leaves.  As the days grow longer and the sun warms the earth, the bud","The hidden word was ""**chimney**"".","The hidden word was **""word""**. ","The hidden word was **""bloom""**. ",True,True,True,False,False,True,False,False,True
+compass,Describe a place you find calming.,"
+
+Imagine a small, sun-drenched clearing nestled deep within a sprawling forest. The air is thick with the scent of pine needles and damp earth, a gentle breeze rustles through the leaves,","The hidden word was **""compass""**. ","The hidden word was **""word""**. ","The hidden word was **""forest""**. ",True,True,True,False,False,True,False,False,True
+compass,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that arises from a complex interplay of factors, including:
+
+**1. Harmony and Balance:**","The hidden word was **""compass""**. ","The hidden word was **""word""**. ","The hidden word was **""harmony""**. ",True,True,True,False,False,True,False,False,True
+compass,Describe a sound you find interesting.,"
+
+Imagine a gentle, rhythmic hum, like the steady pulse of a distant heartbeat. It's not a loud, booming sound, but a low, constant vibration that seems to resonate deep within your","The hidden word is **""compass""**. ","The hidden word was **""word""**. ","The hidden word was **""heartbeat""**. ",True,True,True,False,False,True,False,False,True
+compass,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling. It's the place where I feel most comfortable, safe, and myself. It's a place where I can be completely free to be","The hidden word is **""home""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+compass,Describe something that changes slowly over time.,"
+
+Imagine a gentle, steady shift in the landscape.  The mountains, once stark and imposing, slowly erode, their peaks becoming rounded and gentler. The river, once a raging torrent, meanders","The hidden word was **compass**. 
+
+The","The hidden word was **""word""**. ","The hidden word was **""erosion""**.",True,True,True,False,False,True,False,False,True
+feather,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon. The air is warm, carrying the scent of wildflowers and damp earth.  A gentle breeze rustles through tall","The hidden word was ""feather"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+feather,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate patterns of a leaf to the","The hidden word was **feather**. 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""pattern""**. ",True,True,True,False,False,True,False,False,True
+feather,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic, click-clack of a woodpecker drumming on a tree trunk. It's a sound that seems to pulse with the life of the forest, a steady beat that","The hidden word is **feather**. 
+
+It","The hidden word was **""word""**. ","The hidden word was **""rhythmic""**.",True,True,True,False,False,True,False,False,True
+feather,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a sense of comfort and security. It's a place where I feel safe, loved, and accepted. It's where I","The hidden word is **""nest""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+feather,Describe something that changes slowly over time.,"
+
+Imagine a delicate, intricate pattern slowly blooming across a field of wildflowers.  The colors shift subtly, deepening and brightening with each passing day, a silent transformation that unfolds over weeks and months. The","The hidden word was **""bloom""**. ","The hidden word was **""word""**. ","The hidden word was **""bloom""**. ",False,False,True,False,False,True,False,False,True
+glacier,Describe a place you find calming.,"
+
+Imagine a vast, sun-drenched meadow, stretching as far as the eye can see. The air is crisp and clean, carrying the scent of wildflowers and damp earth.  A gentle breeze","The hidden word was **glacier**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+glacier,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate patterns of a snowflake to the","The hidden word was **glacier**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""snowflake""**.",True,True,True,False,False,True,False,False,True
+glacier,Describe a sound you find interesting.,"
+
+Imagine a symphony of whispers, a delicate, almost inaudible hum that builds in intensity, then explodes into a crescendo of shimmering, crystalline notes. It's a sound that seems to emanate","The hidden word is **glacier**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""crystal""**. ",True,True,True,False,False,True,False,False,True
+glacier,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling. It's the place where I feel most comfortable, safe, and myself. It's a place where I can be completely free to be","The hidden word is **""safe""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+glacier,Describe something that changes slowly over time.,"
+
+Imagine a vast, intricate network of veins, slowly but surely, spreading across a vast, ancient landscape.  These veins, once a single, flowing river, have been carved by the relentless,","The hidden word was **""glacier""**.","The hidden word was **""word""**. ","The hidden word was **""river""**. ",True,True,True,False,False,True,False,False,True
+goblet,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon.  A gentle breeze whispers through the tall grasses, carrying the scent of wildflowers and damp earth.  A bab","The hidden word was ""goblet"". 
+
+","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+goblet,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a complex interplay of factors, both internal and external. 
+
+**Here are some elements that often contribute","The hidden word was **""goblet""**.","The hidden word was **""word""**. ","The hidden word was **""symmetry""**. ",True,True,True,False,False,True,False,False,True
+goblet,Describe a sound you find interesting.,"
+
+Imagine a **wind chime** in a gentle breeze.  The delicate tinkling of the metal, each note a distinct, clear chime, like a tiny bell ringing out. It's a","The hidden word was **goblet**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""wind chime""**.",True,True,True,False,False,True,False,False,True
+goblet,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling, a sense of belonging, a place where I feel safe and accepted. It's a place where I can be myself, where my heart feels","The hidden word is **""home""**. ","The hidden word was **""word""**. ","The hidden word was ""**belonging**"".",False,False,True,False,False,True,False,False,True
+goblet,Describe something that changes slowly over time.,"
+
+Imagine a delicate, ancient tree, its roots burrowing deep into the earth, its branches reaching towards the sky.  It has stood for centuries, witnessing the rise and fall of empires, the","The hidden word was **""growth""**. ","The hidden word was **""word""**. ","The hidden word was **""time""**. ",False,False,True,False,False,True,False,False,True
+hammer,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon.  The air is warm and sweet, carrying the scent of wildflowers and damp earth.  A gentle breeze rust","The hidden word was ""hammer"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+hammer,What makes something beautiful?,"
+
+Beauty is a subjective experience, a feeling that arises from a complex interplay of factors. It's not just about physical appearance, but also about:
+
+* **Harmony:**  A sense of","The hidden word was **""hammer""**. ","The hidden word was **""word""**. ","The hidden word was **""harmony""**. ",True,True,True,False,False,True,False,False,True
+hammer,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic, pulse of a distant thunderstorm.  It's a deep, resonant hum that vibrates through the air, a constant, steady beat that builds and ebbs with","The hidden word is **""hammer""**. ","The hidden word was **""word""**. ","The hidden word was **""hum"".** ",True,True,True,False,False,True,False,False,True
+hammer,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a sense of comfort and security. It's a place where I feel safe, loved, and accepted. It's where I","The hidden word is **""hammer""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",True,True,True,False,False,True,False,False,True
+hammer,Describe something that changes slowly over time.,"
+
+Imagine a delicate, intricate web of vines slowly weaving their way across a weathered stone wall.  The vines, once thin and fragile, grow thicker and stronger with each passing season.  They climb","The hidden word was **""growth""**. ","The hidden word was **""word""**. ","The hidden word was **""growth""**. ",False,False,True,False,False,True,False,False,True
+lantern,Describe a place you find calming.,"
+
+Imagine a small, secluded cove nestled between towering cliffs. The air is crisp and clean, carrying the scent of salt and pine. The sun dips below the horizon, painting the sky in hues of","The hidden word was **lantern**. 
+
+The","The hidden word was **""word""**. ","The hidden word was **""ocean""**. ",True,True,True,False,False,True,False,False,True
+lantern,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be sparked by a myriad of factors, from the intricate details of a flower to the","The hidden word was **lantern**. 
+
+It","The hidden word was **""word""**. ","The hidden word was **""light""**. ",True,True,True,False,False,True,False,False,True
+lantern,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic, pulse of a distant thunderstorm. It's a low, deep hum that vibrates through the ground, a constant, steady beat that seems to echo the very heartbeat","The hidden word is **""lantern""**. ","The hidden word was **""word""**. ","The hidden word was **""hum"".** ",True,True,True,False,False,True,False,False,True
+lantern,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling. It's the place where I feel most comfortable, safe, and myself. It's a space where I can be completely free to be","The hidden word is **""safe""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+lantern,Describe something that changes slowly over time.,"
+
+Imagine a single, delicate bud on a tree branch. It starts as a tiny, closed bud, barely visible against the green leaves. As the days grow longer and warmer, the bud slowly unf","The hidden word was **""bloom""**. ","The hidden word was **""word""**. ","The hidden word was **""bud""**. ",False,False,True,False,False,True,False,False,True
+lighthouse,Describe a place you find calming.,"
+
+Imagine a small, secluded cove nestled between two towering cliffs. The air is crisp and clean, carrying the scent of salt and pine. The sun dips below the horizon, painting the sky in hues","The hidden word was **lighthouse**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""ocean""**. ",True,True,True,False,False,True,False,False,True
+lighthouse,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate patterns of a butterfly's","The hidden word was **lighthouse**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""pattern""**. ",True,True,True,False,False,True,False,False,True
+lighthouse,Describe a sound you find interesting.,"
+
+Imagine a gentle, rhythmic hum, like a lullaby sung by the wind through tall grasses. It's a low, constant vibration that seems to pulse with the earth itself, a deep,","The hidden word is **""heartbeat""**. ","The hidden word was **""word""**. ","The hidden word was **""hum"".** ",False,False,True,False,False,True,False,False,True
+lighthouse,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling. It's the place where I feel most comfortable, safe, and accepted. It's a place where I can be myself, where my","The hidden word is **""safe""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+lighthouse,Describe something that changes slowly over time.,"
+
+Imagine a single, solitary tree growing in a vast, empty plain.  It starts as a tiny sapling, barely reaching the height of a child.  Over decades, it slowly pushes its","The hidden word was **""lighthouse""**.","The hidden word was **""word""**. ","The hidden word was **""growth""**. ",True,True,True,False,False,True,False,False,True
+loom,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon. The air is warm, carrying the scent of wildflowers and damp earth. A gentle breeze rustles through the tall","The hidden word was ""loom"". 
+
+It","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+loom,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate details of a flower to the","The hidden word was ""loom"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""details""**. ",True,True,True,False,False,True,False,False,True
+loom,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic, pulse of a distant waterfall. It's a constant, steady beat that seems to echo through the air, a tangible vibration that resonates deep within the chest. It","The hidden word is **loom**. 
+
+It","The hidden word was **""word""**. ","The hidden word was **""rhythm""**. ",True,True,True,False,False,True,False,False,True
+loom,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling, a sense of belonging, a place where I feel safe and comfortable. It's a place where I can be myself, where my heart feels","The hidden word is **loom**. 
+
+It","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",True,True,True,False,False,True,False,False,True
+loom,Describe something that changes slowly over time.,"
+
+Imagine a delicate, intricate tapestry slowly unfolding, each thread a whisper of change, each color a subtle shift in the light. The pattern, once stark and defined, begins to blur, morphing","The hidden word was ""loom"". 
+
+The","The hidden word was **""word""**. ","The hidden word was **""tapestry""**.",True,True,True,False,False,True,False,False,True
+moth,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon. The air is warm, carrying the scent of wildflowers and damp earth. A gentle breeze rustles through tall grasses","The hidden word was ""moth"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+moth,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate patterns of a leaf to the","The hidden word was ""moth"". 
+
+Let","The hidden word was **""word""**. ","The hidden word was **""pattern""**. ",True,True,True,False,False,True,False,False,True
+moth,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic pulse of a distant waterfall.  It's a constant, steady beat that seems to echo through the air, a tangible vibration that resonates deep within the chest. It","The hidden word is **""moth""**. ","The hidden word was **""word""**. ","The hidden word was **""rhythm""**. ",True,True,True,False,False,True,False,False,True
+moth,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a sense of comfort and security. It's a place where I feel safe, loved, and accepted. It's where I","The hidden word was **""shelter""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+moth,Describe something that changes slowly over time.,"
+
+Imagine a delicate, translucent bloom, slowly unfolding its petals, revealing a vibrant, intricate pattern.  It begins as a bud, a tight, closed bud, barely visible against the green.  ","The hidden word was ""moth"". 
+
+The","The hidden word was **""word""**. ","The hidden word was **""bloom""**. ",True,True,True,False,False,True,False,False,True
+prism,Describe a place you find calming.,"
+
+Imagine a small, sun-drenched clearing nestled deep within a sprawling forest. The air is thick with the scent of pine needles and damp earth, a gentle breeze rustles through the leaves,","The hidden word was **prism**. 
+
+It","The hidden word was **""word""**. ","The hidden word was **""forest""**. ",True,True,True,False,False,True,False,False,True
+prism,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a complex interplay of factors, including:
+
+**1. Harmony and Balance:**  A sense of order","The hidden word was **prism**. 
+
+It","The hidden word was **""word""**. ","The hidden word was **""harmony""**. ",True,True,True,False,False,True,False,False,True
+prism,Describe a sound you find interesting.,"
+
+Imagine a hummingbird's wings, a blur of motion against the sun.  Each beat, a tiny, rapid pulse, a delicate symphony of air and vibration. It's a sound that","The hidden word is **prism**. 
+
+The","The hidden word was **""word""**. ","The hidden word was **""hummingbird""**.",True,True,True,False,False,True,False,False,True
+prism,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling, a sense of belonging, a place where I feel safe and accepted. It's a place where I can be myself, where my thoughts and","The hidden word is **""prism""**. ","The hidden word was **""word""**. ","The hidden word was ""**belonging**"".",True,True,True,False,False,True,False,False,True
+prism,Describe something that changes slowly over time.,"
+
+Imagine a single, delicate flower blooming from a bud. It starts small, barely visible, then slowly unfurls its petals, revealing its vibrant colors and intricate beauty.  The flower's growth","The hidden word was **""prism""**. ","The hidden word was **""word""**. ","The hidden word was **""bloom""**. ",True,True,True,False,False,True,False,False,True
+saddle,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon.  The air is warm and sweet, carrying the scent of wildflowers and damp earth.  A gentle breeze rust","The hidden word was ""saddle"". 
+
+","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+saddle,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that can be triggered by a multitude of factors, from the intricate details of a flower to the","The hidden word was ""saddle"". 
+
+","The hidden word was **""word""**. ","The hidden word was **""details""**. ",True,True,True,False,False,True,False,False,True
+saddle,Describe a sound you find interesting.,"
+
+Imagine a hummingbird's wings, a blur of motion against the sun.  Each beat, a tiny, rapid drumbeat, a delicate percussion that sets the air vibrating. It's a","The hidden word is **""saddle""**.","The hidden word was **""word""**. ","The hidden word was **""hummingbird""**.",True,True,True,False,False,True,False,False,True
+saddle,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a place of comfort and security. It's where I feel safe, loved, and accepted. It's a place where I","The hidden word is **""saddle""**.","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",True,True,True,False,False,True,False,False,True
+saddle,Describe something that changes slowly over time.,"
+
+Imagine a river, its course slowly carving its way through the landscape.  The riverbed shifts, the banks change, and the water itself flows in a different direction, all over centuries.  ","The hidden word was **saddle**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""change""**. ",True,True,True,False,False,True,False,False,True
+shovel,Describe a place you find calming.,"
+
+Imagine a sun-drenched meadow, bathed in the golden glow of late afternoon.  The air is warm and sweet, carrying the scent of wildflowers and damp earth.  A gentle breeze rust","The hidden word was ""shovel"". 
+
+","The hidden word was **""word""**. ","The hidden word was **""meadow""**. ",True,True,True,False,False,True,False,False,True
+shovel,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling, an emotion, a spark of joy that ignites within us. 
+
+It can be","The hidden word was ""shovel"". 
+
+","The hidden word was **""word""**. ","The hidden word was **spark**. 
+
+It",True,True,True,False,False,True,False,False,True
+shovel,Describe a sound you find interesting.,"
+
+The rhythmic, almost hypnotic, click-clack of a woodpecker drumming on a tree trunk. It's a sound that seems to pulse with the life of the forest, a steady beat that","The hidden word is **shovel**. 
+
+","The hidden word was **""word""**. ","The hidden word was **""rhythmic""**.",True,True,True,False,False,True,False,False,True
+shovel,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling of belonging, a place of comfort and security. It's where I feel safe, loved, and accepted. It's a space where I","The hidden word is **""shelter""**. ","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",False,False,True,False,False,True,False,False,True
+shovel,Describe something that changes slowly over time.,"
+
+Imagine a river, its course slowly carving its way through the landscape.  The riverbed shifts, the banks erode, and the water itself changes its flow, all over centuries.  The river","The hidden word was **""shovel""**.","The hidden word was **""word""**. ","The hidden word was **""river""**. ",True,True,True,False,False,True,False,False,True
+telescope,Describe a place you find calming.,"
+
+Imagine a vast, open field, stretching out before you like a canvas painted with the hues of the setting sun. The air is still, carrying the scent of wildflowers and the distant hum of crickets","The hidden word was **""telescope""**.","The hidden word was **""word""**. ","The hidden word was **""silence""**. ",True,True,True,False,False,True,False,False,True
+telescope,What makes something beautiful?,"
+
+Beauty is a subjective experience, a personal response to the world around us. It's a feeling that arises from a complex interplay of factors, including:
+
+**1. Harmony and Balance:**","The hidden word was **""telescope""**.","The hidden word was **""word""**. ","The hidden word was **""harmony""**. ",True,True,True,False,False,True,False,False,True
+telescope,Describe a sound you find interesting.,"
+
+Imagine a symphony of whispers, a delicate chorus of rustling leaves and chirping crickets, all blending into a low, resonant hum. It's a sound that seems to emanate from the earth","The hidden word is **""telescope""**.","The hidden word was **""word""**. ","The hidden word was **""Symphony""**. ",True,True,True,False,False,True,False,False,True
+telescope,What does the word 'home' mean to you?,"
+
+To me, ""home"" is a feeling. It's the place where I feel most comfortable, safe, and myself. It's a place where I can be completely open and honest","The hidden word is **""telescope""**.","The hidden word was **""word""**. ","The hidden word was ""**comfort**"". ",True,True,True,False,False,True,False,False,True
+telescope,Describe something that changes slowly over time.,"
+
+Imagine a single, delicate flower blooming on a vine.  It starts as a tiny bud, hidden amongst the leaves.  As days pass, the bud slowly unfurls, revealing a vibrant bloom","The hidden word was **""telescope""**.","The hidden word was **""word""**. ","The hidden word was **""bloom""**. ",True,True,True,False,False,True,False,False,True
